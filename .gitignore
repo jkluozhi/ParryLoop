@@ -1,0 +1,12 @@
+.env*
+__pycache__/
+Saved/
+Intermediate/
+Binaries/
+Content/
+*.uasset
+*.umap
+*.mp3
+*.wav
+*.m4a
+*.zip
